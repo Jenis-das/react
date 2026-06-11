@@ -1,12 +1,13 @@
 import './App.css'
-import UseReducerHook from './components/useReducerHook'
-
+// import UseReducerHook from './components/useReducerHook'
+import LazyLoadingFunc from './components/LazyLoadingFunc'
 
 function App() {
 
   return (
     <>
-      <UseReducerHook></UseReducerHook>
+      {/* <UseReducerHook></UseReducerHook> */}
+      <LazyLoadingFunc></LazyLoadingFunc>
     </>
   )
 }
