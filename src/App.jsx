@@ -1,7 +1,9 @@
 // import './App.css'
 // import UseReducerHook from './components/useReducerHook'
 // import LazyLoadingFunc from './components/LazyLoadingFunc'
-import UseApiHook from './components/UseApiHook'
+// import UseApiHook from './components/UseApiHook'
+import UseOptimisticHook from "./components/UseOptimisticHook"
+
 
 function App() {
 
@@ -9,7 +11,8 @@ function App() {
     <>
       {/* <UseReducerHook></UseReducerHook> */}
       {/* <LazyLoadingFunc></LazyLoadingFunc> */}
-      <UseApiHook/>
+      {/* <UseApiHook/> */}
+      <UseOptimisticHook/>
     </>
   )
 }
