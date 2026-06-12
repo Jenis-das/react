@@ -2,8 +2,8 @@
 // import UseReducerHook from './components/useReducerHook'
 // import LazyLoadingFunc from './components/LazyLoadingFunc'
 // import UseApiHook from './components/UseApiHook'
-import UseOptimisticHook from "./components/UseOptimisticHook"
-
+// import UseOptimisticHook from "./components/UseOptimisticHook"
+import ActivityWrapper from "./components/ActivityWrapper"
 
 function App() {
 
@@ -12,7 +12,9 @@ function App() {
       {/* <UseReducerHook></UseReducerHook> */}
       {/* <LazyLoadingFunc></LazyLoadingFunc> */}
       {/* <UseApiHook/> */}
-      <UseOptimisticHook/>
+      {/* <UseOptimisticHook/> */}
+
+      <ActivityWrapper/>
     </>
   )
 }
