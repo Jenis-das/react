@@ -4,6 +4,8 @@
 // import UseApiHook from './components/UseApiHook'
 // import UseOptimisticHook from "./components/UseOptimisticHook"
 import ActivityWrapper from "./components/ActivityWrapper"
+import UseEffectEventHook from "./components/UseEffectEventHook"
+
 
 function App() {
 
@@ -13,8 +15,9 @@ function App() {
       {/* <LazyLoadingFunc></LazyLoadingFunc> */}
       {/* <UseApiHook/> */}
       {/* <UseOptimisticHook/> */}
+      {/* <ActivityWrapper/> */}
 
-      <ActivityWrapper/>
+      <UseEffectEventHook/>
     </>
   )
 }
