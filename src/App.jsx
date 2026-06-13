@@ -12,8 +12,11 @@
 // import OldMethod from './components/ForwardRefL'
 // import UseTransitionHook from './components/UseTransitionHook'
 // import UseIDHook from './components/UseIDHook'
+// import UseFormStatusL from './components/UseFormStatusL'
 
-import UseFormStatusL from './components/UseFormStatusL'
+
+import UpdateObject from './components/UpdateObject'
+import UpdateArray from './components/UpdateArray'
 
 function App() {
   
@@ -32,8 +35,11 @@ function App() {
       {/* <NewMethod btnRef={btnRef}/> */}
       {/* <UseTransitionHook/> */}
       {/* <UseIDHook/> */}
+      {/* <UseFormStatusL/> */}
 
-      <UseFormStatusL/>
+      <UpdateObject/>
+      <UpdateArray/>
+
     </>
   )
 }
