@@ -10,8 +10,10 @@
 // import NewMethod from './components/ForwardRefL'
 // import { useRef } from 'react'
 // import OldMethod from './components/ForwardRefL'
+// import UseTransitionHook from './components/UseTransitionHook'
 
-import UseTransitionHook from './components/UseTransitionHook'
+import UseIDHook from './components/UseIDHook'
+
 
 function App() {
   
@@ -28,9 +30,9 @@ function App() {
       {/* <UseRefL/> */}
       {/* <OldMethod btnRef={btnRef}/> */}
       {/* <NewMethod btnRef={btnRef}/> */}
+      {/* <UseTransitionHook/> */}
 
-      <UseTransitionHook/>
-
+       <UseIDHook/>
 
     </>
   )
