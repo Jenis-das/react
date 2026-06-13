@@ -18,9 +18,9 @@
 // import College from './components/contextApiEg/College'
 // import CustomHook from './components/CustomHookTest'
 // import UseActionStateHook from './components/useActionStateHook'
+// import UseMemoHook from "./components/UseMemoHook";
 
-import UseMemoHook from "./components/UseMemoHook";
-
+import UseCallBackHook from "./components/UseCallBackHook";
 function App() {
   // const btnRef = useRef(null)
   return (
@@ -43,8 +43,10 @@ function App() {
       {/* <College/> */}
       {/* <CustomHook/> */}
       {/* <UseActionStateHook/> */}
+      {/* <UseMemoHook/>   */}
 
-      <UseMemoHook/>  
+      <UseCallBackHook/>
+
     </>
   );
 }
