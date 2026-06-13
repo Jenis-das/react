@@ -8,12 +8,14 @@
 // import ViewTodoRTK from "./components/RTK/ViewTodoRTK"
 // import UseRefL from './components/UseRefL'
 // import NewMethod from './components/ForwardRefL'
-import { useRef } from 'react'
-import OldMethod from './components/ForwardRefL'
+// import { useRef } from 'react'
+// import OldMethod from './components/ForwardRefL'
+
+import UseTransitionHook from './components/UseTransitionHook'
 
 function App() {
   
-  const btnRef = useRef(null)
+  // const btnRef = useRef(null)
   return (
     <>
       {/* <UseReducerHook></UseReducerHook> */}
@@ -24,10 +26,12 @@ function App() {
       {/* <UseEffectEventHook/> */}
       {/* <ViewTodoRTK/> */}
       {/* <UseRefL/> */}
-
-
-      <OldMethod btnRef={btnRef}/>
+      {/* <OldMethod btnRef={btnRef}/> */}
       {/* <NewMethod btnRef={btnRef}/> */}
+
+      <UseTransitionHook/>
+
+
     </>
   )
 }
