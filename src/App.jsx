@@ -17,11 +17,11 @@
 // import UpdateArray from './components/UpdateArray'
 // import College from './components/contextApiEg/College'
 // import CustomHook from './components/CustomHookTest'
+// import UseActionStateHook from './components/useActionStateHook'
 
-import UseActionStateHook from './components/useActionStateHook'
+import UseMemoHook from "./components/UseMemoHook";
 
 function App() {
-  
   // const btnRef = useRef(null)
   return (
     <>
@@ -42,10 +42,11 @@ function App() {
       <UpdateArray/> */}
       {/* <College/> */}
       {/* <CustomHook/> */}
-      
-      <UseActionStateHook/>
+      {/* <UseActionStateHook/> */}
+
+      <UseMemoHook/>  
     </>
-  )
+  );
 }
 
-export default App
+export default App;
