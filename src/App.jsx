@@ -15,8 +15,9 @@
 // import UseFormStatusL from './components/UseFormStatusL'
 // import UpdateObject from './components/UpdateObject'
 // import UpdateArray from './components/UpdateArray'
-import College from './components/contextApiEg/College'
+// import College from './components/contextApiEg/College'
 
+import CustomHook from './components/CustomHookTest'
 
 function App() {
   
@@ -38,9 +39,9 @@ function App() {
       {/* <UseFormStatusL/> */}
       {/* <UpdateObject/>
       <UpdateArray/> */}
+      {/* <College/> */}
 
-      <College/>
-      
+      <CustomHook/>
     </>
   )
 }
