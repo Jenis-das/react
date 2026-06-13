@@ -6,11 +6,14 @@
 // import ActivityWrapper from "./components/ActivityWrapper"
 // import UseEffectEventHook from "./components/UseEffectEventHook"
 // import ViewTodoRTK from "./components/RTK/ViewTodoRTK"
-import UseRefL from './components/UseRefL'
-
+// import UseRefL from './components/UseRefL'
+import { useRef } from 'react'
+// import OldMethod from './components/ForwardRefL'
+import NewMethod from './components/ForwardRefL'
 
 function App() {
-
+  
+  const btnRef = useRef(null)
   return (
     <>
       {/* <UseReducerHook></UseReducerHook> */}
@@ -20,8 +23,11 @@ function App() {
       {/* <ActivityWrapper/> */}
       {/* <UseEffectEventHook/> */}
       {/* <ViewTodoRTK/> */}
+      {/* <UseRefL/> */}
 
-      <UseRefL/>
+
+      {/* <OldMethod btnRef={btnRef}/> */}
+      <NewMethod btnRef={btnRef}/>
     </>
   )
 }
