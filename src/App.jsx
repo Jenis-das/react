@@ -5,7 +5,7 @@
 // import UseOptimisticHook from "./components/UseOptimisticHook"
 // import ActivityWrapper from "./components/ActivityWrapper"
 // import UseEffectEventHook from "./components/UseEffectEventHook"
-
+import ViewTodoRTK from "./components/RTK/ViewTodoRTK"
 
 function App() {
 
@@ -16,8 +16,9 @@ function App() {
       {/* <UseApiHook/> */}
       {/* <UseOptimisticHook/> */}
       {/* <ActivityWrapper/> */}
-
       {/* <UseEffectEventHook/> */}
+      <ViewTodoRTK/>
+
     </>
   )
 }
