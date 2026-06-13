@@ -13,10 +13,10 @@
 // import UseTransitionHook from './components/UseTransitionHook'
 // import UseIDHook from './components/UseIDHook'
 // import UseFormStatusL from './components/UseFormStatusL'
+// import UpdateObject from './components/UpdateObject'
+// import UpdateArray from './components/UpdateArray'
+import College from './components/contextApiEg/College'
 
-
-import UpdateObject from './components/UpdateObject'
-import UpdateArray from './components/UpdateArray'
 
 function App() {
   
@@ -36,10 +36,11 @@ function App() {
       {/* <UseTransitionHook/> */}
       {/* <UseIDHook/> */}
       {/* <UseFormStatusL/> */}
+      {/* <UpdateObject/>
+      <UpdateArray/> */}
 
-      <UpdateObject/>
-      <UpdateArray/>
-
+      <College/>
+      
     </>
   )
 }
