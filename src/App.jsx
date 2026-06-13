@@ -7,9 +7,9 @@
 // import UseEffectEventHook from "./components/UseEffectEventHook"
 // import ViewTodoRTK from "./components/RTK/ViewTodoRTK"
 // import UseRefL from './components/UseRefL'
+// import NewMethod from './components/ForwardRefL'
 import { useRef } from 'react'
-// import OldMethod from './components/ForwardRefL'
-import NewMethod from './components/ForwardRefL'
+import OldMethod from './components/ForwardRefL'
 
 function App() {
   
@@ -26,8 +26,8 @@ function App() {
       {/* <UseRefL/> */}
 
 
-      {/* <OldMethod btnRef={btnRef}/> */}
-      <NewMethod btnRef={btnRef}/>
+      <OldMethod btnRef={btnRef}/>
+      {/* <NewMethod btnRef={btnRef}/> */}
     </>
   )
 }
