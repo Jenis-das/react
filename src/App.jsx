@@ -16,8 +16,9 @@
 // import UpdateObject from './components/UpdateObject'
 // import UpdateArray from './components/UpdateArray'
 // import College from './components/contextApiEg/College'
+// import CustomHook from './components/CustomHookTest'
 
-import CustomHook from './components/CustomHookTest'
+import UseActionStateHook from './components/useActionStateHook'
 
 function App() {
   
@@ -40,8 +41,9 @@ function App() {
       {/* <UpdateObject/>
       <UpdateArray/> */}
       {/* <College/> */}
-
-      <CustomHook/>
+      {/* <CustomHook/> */}
+      
+      <UseActionStateHook/>
     </>
   )
 }
